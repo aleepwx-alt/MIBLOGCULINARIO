@@ -1,0 +1,85 @@
+body{
+  background: #bba987;
+}
+h1{
+  color: #4a3e21;
+  text-align: center;
+  margin-top: 20px;
+}
+h2{
+  color: #4a3e21;
+  text-align: center;
+  margin-top: 20px;
+}
+h3{
+  border: 5px solid #6e5f41;
+  display: block;
+  margin: 0px auto;
+}
+p{
+  color: #110000;
+  font-size: 16px;
+  line-height: 1.5;
+}
+img{
+  width: 150px;
+  border: 20px solid #2e1e08;
+  display: block;
+  margin: 20px auto;
+}
+div{
+  border: 10px solid #948363;
+  display: block;
+  margin: 0px auto;
+}
+nav{
+  border: 5px solid #6e5f41;
+  display: block;
+  margin: 0px auto;
+}
+section{
+  color: 948363;
+  margin: 5px auto;
+}
+ul{
+  border: 5px solid #2e1e08;
+  display: block;
+  margin: 5px auto;
+}
+footer{
+  border: 7px solid #6e5f41;
+  display: block;
+  margin: 7px auto;
+}
+/* Hamburguesa */
+.hamburguesa {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    background: var(--verde);
+    padding: 1rem;
+    border-radius: 0 0 10px 10px;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .hamburguesa {
+    display: block;
+  }
+}
